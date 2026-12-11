@@ -1,0 +1,49 @@
+{
+  "_aviso": "VALORES DE EXEMPLO, NAO VALIDADOS. Substituir pelos parametros da politica de credito da empresa antes de usar em decisao real.",
+  "moeda_base": "BRL",
+  "data_base": "2026-12-10",
+  "carteira_total_ar": 0,
+  "patrimonio_liquido_credora": 0,
+
+  "pesos_score": {
+    "bureau": 0.30,
+    "comportamento_interno": 0.30,
+    "financeiro": 0.25,
+    "cadastral": 0.15
+  },
+
+  "classes": [
+    {"classe": "A", "score_min": 80, "fator_limite": 1.00, "prazo_max_dias": 60, "acao": "Aprovar conforme necessidade; revisar em 12 meses."},
+    {"classe": "B", "score_min": 65, "fator_limite": 0.80, "prazo_max_dias": 45, "acao": "Aprovar com limite reduzido; revisar em 6 meses."},
+    {"classe": "C", "score_min": 50, "fator_limite": 0.50, "prazo_max_dias": 30, "acao": "Aprovar parcial; pedir garantia ou seguro para o excedente; revisar em 3 meses."},
+    {"classe": "D", "score_min": 35, "fator_limite": 0.25, "prazo_max_dias": 15, "acao": "Somente com garantia real, carta-fianca ou seguro; revisar mensalmente."},
+    {"classe": "E", "score_min": 0,  "fator_limite": 0.00, "prazo_max_dias": 0,  "acao": "Venda somente antecipada (pagamento a vista)."}
+  ],
+
+  "metodos_limite": {
+    "dias_ciclo_faturamento": 7,
+    "pct_faturamento_mensal_cliente": 0.10,
+    "pct_pl_cliente": 0.10,
+    "fator_maior_acumulo_12m": 1.20
+  },
+
+  "concentracao": {
+    "pct_max_carteira_ar": 0.10,
+    "pct_max_pl_credora": 0.05
+  },
+
+  "bloqueios": {
+    "recuperacao_judicial_ou_falencia": true,
+    "situacao_cadastral_inativa": true,
+    "titulos_vencidos_internos_dias_max": 30,
+    "protestos_valor_max": 0,
+    "meses_fundacao_min_sem_garantia": 12
+  },
+
+  "alcadas": [
+    {"ate": 100000,  "aprovador": "Analista de credito"},
+    {"ate": 500000,  "aprovador": "Coordenador de credito"},
+    {"ate": 2000000, "aprovador": "Gerente financeiro"},
+    {"ate": null,    "aprovador": "Comite de credito"}
+  ]
+}

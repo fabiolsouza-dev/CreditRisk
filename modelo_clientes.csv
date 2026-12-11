@@ -1,0 +1,6 @@
+cliente;grupo_economico;meses_fundacao;situacao_cadastral;score_bureau;protestos_valor;pendencias_financeiras_valor;recuperacao_judicial;meses_relacionamento;atraso_medio_ponderado_dias;pct_pago_em_atraso;maior_atraso_dias;vencidos_atuais_dias_max;maior_acumulo_12m;exposicao_atual;faturamento_anual;patrimonio_liquido;divida_liquida;ebitda;liquidez_corrente;compras_mensais_previstas;prazo_solicitado_dias;limite_solicitado;garantia_valor
+EXEMPLO Alfa Distribuidora;G1;120;ativa;850;0;0;nao;36;2;0,05;15;0;900000;700000;60000000;15000000;8000000;6000000;1,6;600000;30;900000;0
+EXEMPLO Beta Atacado;G1;48;ativa;620;0;5000;nao;12;9;0,35;45;10;400000;450000;20000000;3000000;6000000;2500000;1,0;300000;45;500000;0
+EXEMPLO Gama Mercados;;8;ativa;700;0;0;nao;;;;;;;;;;;;;100000;30;;0
+EXEMPLO Delta Comercio;;72;ativa;400;25000;0;nao;24;25;0,7;90;55;300000;320000;;;;;;200000;30;300000;0
+EXEMPLO Epsilon Foods;;60;ativa;;0;0;sim;10;5;0,1;20;0;150000;100000;10000000;2000000;;;;120000;30;;150000
